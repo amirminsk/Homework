@@ -27,10 +27,7 @@ Three experiments were run:
 
 | File | What it is |
 |---|---|
-| `graph_report.docx` | The full written report |
-| `graph_gcn_vs_gat.py` | Short script, trains GCN and GAT once each (quick demo) |
 | `graph_experiment.py` | Full script, runs all three experiments and saves `results.json` |
-| `make_graph_figs.py` | Reads `results.json` and generates the report figures |
 | `results.json` | Output from `graph_experiment.py` (the real numbers used in the report) |
 
 
